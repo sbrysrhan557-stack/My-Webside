@@ -6,7 +6,7 @@
   --black-color: #000;
   --gray-color: #999999;
 }
-/* #00b8a1 , #00b8a133 */
+
 * {
   margin: 0;
   padding: 0;
@@ -92,6 +92,8 @@ section {
 .section-heading h2 span {
   color: var(--primary-color);
 }
+
+/* Color Chosse */
 .color-switcher {
   color: var(--primary-color);
   position: fixed;
@@ -121,6 +123,32 @@ section {
 
 .color-switcher input[type="color"]:hover {
   transform: scale(1.1);
+}
+
+/* Whatsapp button Style */
+.whatt {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  bottom: 30px;
+  left: 30px;
+  border-radius: 50%;
+}
+.whatt:hover a {
+  box-shadow: 0 0 15px var(--primary-color);
+  transform: scale(1.07);
+}
+.whatt a {
+  color: var(--black-color);
+  background-color: var(--primary-color);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 /* Header */
@@ -175,7 +203,7 @@ header .container nav div {
   align-items: center;
   gap: 20px;
 }
-header .container nav div i:not( a i){
+header .container nav div i:not(a i) {
   color: var(--primary-color);
   display: none;
   font-size: 24px;
@@ -641,7 +669,7 @@ header .container nav div i:not( a i){
 }
 
 .timeline-item.future .card .year {
-    background: color-mix(in srgb, var(--gray-color), transparent 90%);
+  background: color-mix(in srgb, var(--gray-color), transparent 90%);
   color: color-mix(in srgb, var(--gray-color), transparent 20%);
 }
 .timeline-item.future .card h3 {
@@ -655,8 +683,6 @@ header .container nav div i:not( a i){
   background: color-mix(in srgb, var(--gray-color), transparent 90%);
   color: color-mix(in srgb, var(--gray-color), transparent 20%);
 }
-
-
 
 /* ============================================================== */
 /* Contant Style */
@@ -798,7 +824,6 @@ footer .container .social a:hover {
 }
 
 @media (max-width: 1280px) {
-  
   header .container nav {
     margin: 0 10px;
     padding: 0px 40px;
@@ -825,9 +850,9 @@ footer .container .social a:hover {
   .container {
     margin: 0 80px;
   }
-  header .container nav div i:not( a i){
-  display: block;
-}
+  header .container nav div i:not(a i) {
+    display: block;
+  }
   header .container nav ul {
     display: none;
     position: absolute;
@@ -841,16 +866,16 @@ footer .container .social a:hover {
     margin: 20px auto;
     z-index: 10;
   }
-    header .container nav ul li a {
-      color: var(--black-color);
-    }
-    header .container nav ul li {
-      padding: 10px;
-    }
+  header .container nav ul li a {
+    color: var(--black-color);
+  }
+  header .container nav ul li {
+    padding: 10px;
+  }
 
-    header .container nav ul.active{
-        display: block;
-    }
+  header .container nav ul.active {
+    display: block;
+  }
 
   #home .content {
     padding: 50px 0 0;
@@ -882,31 +907,6 @@ footer .container .social a:hover {
   }
 }
 
-/* Whatsapp button Style */
-.whatt {
-  display: none;
-  position: fixed;
-  z-index: 10;
-  bottom: 30px;
-  left: 30px;
-  border-radius: 50%;
-}
-.whatt:hover a{
-  box-shadow: 0 0 15px var(--primary-color);
-  transform: scale(1.07);
-}
-.whatt a {
-  color: var(--black-color);
-  background-color: var(--primary-color);
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-  font-size: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
 @media (max-width: 768px) {
   .container {
     margin: 0 30px;
